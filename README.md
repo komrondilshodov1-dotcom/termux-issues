@@ -80,4 +80,4 @@ while True:
 4. Change exchange rates
 5. Exit
 ================================
-Choose:
+Choose:Smm
